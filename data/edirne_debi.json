@@ -1,9 +1,9 @@
 {
     "source_url":  "https://edirnenehir.dsi.gov.tr/",
     "source_title":  "DSİ 11. Bölge Müdürlüğü — Nehir Debileri",
-    "date":  "2026-12-21",
-    "display_date":  "21.12.2026",
-    "fetched_at_utc":  "2026-12-21T11:35:06Z",
+    "date":  "2026-12-22",
+    "display_date":  "22.12.2026",
+    "fetched_at_utc":  "2026-12-22T11:35:05Z",
     "status":  "ok",
     "stations":  [
                      {
@@ -42,7 +42,7 @@
                          "name":  "Harmanlı",
                          "country":  "BG",
                          "time":  "08:00",
-                         "discharge_m3s":  41,
+                         "discharge_m3s":  44,
                          "lat":  41.9303,
                          "lon":  25.9015
                      },
@@ -52,7 +52,7 @@
                          "name":  "Svilengrad",
                          "country":  "BG",
                          "time":  "08:00",
-                         "discharge_m3s":  59,
+                         "discharge_m3s":  57,
                          "lat":  41.7682,
                          "lon":  26.1979
                      },
@@ -73,7 +73,7 @@
                          "name":  "İpsala",
                          "country":  "TR",
                          "time":  "08:00",
-                         "discharge_m3s":  169,
+                         "discharge_m3s":  170,
                          "lat":  40.9217,
                          "lon":  26.384
                      },
@@ -103,7 +103,7 @@
                          "name":  "Yenicegörece",
                          "country":  "TR",
                          "time":  "08:00",
-                         "discharge_m3s":  8,
+                         "discharge_m3s":  7,
                          "lat":  41.084,
                          "lon":  26.535
                      }
@@ -274,6 +274,23 @@
                                          "ergene_inanli":  2,
                                          "ergene_luleburgaz":  3,
                                          "ergene_yenicegorece":  8
+                                     }
+                    },
+                    {
+                        "date":  "2026-12-22",
+                        "display_date":  "22.12.2026",
+                        "fetched_at_utc":  "2026-12-22T11:35:05Z",
+                        "stations":  {
+                                         "arda_ivoylovgrad":  0,
+                                         "tunca_elhova":  7,
+                                         "tunca_suakacagi":  7,
+                                         "meric_harmanli":  44,
+                                         "meric_svilengrad":  57,
+                                         "meric_kirishane":  101,
+                                         "meric_ipsala":  170,
+                                         "ergene_inanli":  2,
+                                         "ergene_luleburgaz":  3,
+                                         "ergene_yenicegorece":  7
                                      }
                     }
                 ]
