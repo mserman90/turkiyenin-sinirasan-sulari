@@ -1,9 +1,9 @@
 {
     "source_url":  "https://edirnenehir.dsi.gov.tr/",
     "source_title":  "DSİ 11. Bölge Müdürlüğü — Nehir Debileri",
-    "date":  "2026-12-25",
-    "display_date":  "25.12.2026",
-    "fetched_at_utc":  "2026-12-25T11:35:06Z",
+    "date":  "2026-12-28",
+    "display_date":  "28.12.2026",
+    "fetched_at_utc":  "2026-12-28T11:35:06Z",
     "status":  "ok",
     "stations":  [
                      {
@@ -22,7 +22,7 @@
                          "name":  "Elhova",
                          "country":  "BG",
                          "time":  "08:00",
-                         "discharge_m3s":  15,
+                         "discharge_m3s":  19,
                          "lat":  42.1724,
                          "lon":  26.5676
                      },
@@ -32,7 +32,7 @@
                          "name":  "Suakacağı",
                          "country":  "TR",
                          "time":  "08:00",
-                         "discharge_m3s":  11,
+                         "discharge_m3s":  15,
                          "lat":  41.8478,
                          "lon":  26.5794
                      },
@@ -42,7 +42,7 @@
                          "name":  "Harmanlı",
                          "country":  "BG",
                          "time":  "08:00",
-                         "discharge_m3s":  62,
+                         "discharge_m3s":  83,
                          "lat":  41.9303,
                          "lon":  25.9015
                      },
@@ -52,7 +52,7 @@
                          "name":  "Svilengrad",
                          "country":  "BG",
                          "time":  "08:00",
-                         "discharge_m3s":  78,
+                         "discharge_m3s":  121,
                          "lat":  41.7682,
                          "lon":  26.1979
                      },
@@ -63,7 +63,7 @@
                          "country":  "TR",
                          "dsi_code":  "D01A003",
                          "time":  "08:00",
-                         "discharge_m3s":  214,
+                         "discharge_m3s":  335,
                          "lat":  41.6472,
                          "lon":  26.5722
                      },
@@ -73,7 +73,7 @@
                          "name":  "İpsala",
                          "country":  "TR",
                          "time":  "08:00",
-                         "discharge_m3s":  150,
+                         "discharge_m3s":  230,
                          "lat":  40.9217,
                          "lon":  26.384
                      },
@@ -339,6 +339,23 @@
                                          "meric_svilengrad":  78,
                                          "meric_kirishane":  214,
                                          "meric_ipsala":  150,
+                                         "ergene_inanli":  2,
+                                         "ergene_luleburgaz":  3,
+                                         "ergene_yenicegorece":  8
+                                     }
+                    },
+                    {
+                        "date":  "2026-12-28",
+                        "display_date":  "28.12.2026",
+                        "fetched_at_utc":  "2026-12-28T11:35:06Z",
+                        "stations":  {
+                                         "arda_ivoylovgrad":  0,
+                                         "tunca_elhova":  19,
+                                         "tunca_suakacagi":  15,
+                                         "meric_harmanli":  83,
+                                         "meric_svilengrad":  121,
+                                         "meric_kirishane":  335,
+                                         "meric_ipsala":  230,
                                          "ergene_inanli":  2,
                                          "ergene_luleburgaz":  3,
                                          "ergene_yenicegorece":  8
