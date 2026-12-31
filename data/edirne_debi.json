@@ -1,9 +1,9 @@
 {
     "source_url":  "https://edirnenehir.dsi.gov.tr/",
     "source_title":  "DSİ 11. Bölge Müdürlüğü — Nehir Debileri",
-    "date":  "2026-12-30",
-    "display_date":  "30.12.2026",
-    "fetched_at_utc":  "2026-12-30T11:35:08Z",
+    "date":  "2026-12-31",
+    "display_date":  "31.12.2026",
+    "fetched_at_utc":  "2026-12-31T11:35:09Z",
     "status":  "ok",
     "stations":  [
                      {
@@ -12,7 +12,7 @@
                          "name":  "Elhova",
                          "country":  "BG",
                          "time":  "08:00",
-                         "discharge_m3s":  14,
+                         "discharge_m3s":  12,
                          "lat":  42.1724,
                          "lon":  26.5676
                      },
@@ -22,7 +22,7 @@
                          "name":  "Suakacağı",
                          "country":  "TR",
                          "time":  "08:00",
-                         "discharge_m3s":  15,
+                         "discharge_m3s":  13,
                          "lat":  41.8478,
                          "lon":  26.5794
                      },
@@ -32,7 +32,7 @@
                          "name":  "Harmanlı",
                          "country":  "BG",
                          "time":  "08:00",
-                         "discharge_m3s":  64,
+                         "discharge_m3s":  62,
                          "lat":  41.9303,
                          "lon":  25.9015
                      },
@@ -42,7 +42,7 @@
                          "name":  "Svilengrad",
                          "country":  "BG",
                          "time":  "08:00",
-                         "discharge_m3s":  92,
+                         "discharge_m3s":  89,
                          "lat":  41.7682,
                          "lon":  26.1979
                      },
@@ -53,7 +53,7 @@
                          "country":  "TR",
                          "dsi_code":  "D01A003",
                          "time":  "08:00",
-                         "discharge_m3s":  168,
+                         "discharge_m3s":  170,
                          "lat":  41.6472,
                          "lon":  26.5722
                      },
@@ -63,7 +63,7 @@
                          "name":  "İpsala",
                          "country":  "TR",
                          "time":  "08:00",
-                         "discharge_m3s":  234,
+                         "discharge_m3s":  181,
                          "lat":  40.9217,
                          "lon":  26.384
                      },
@@ -93,7 +93,7 @@
                          "name":  "Yenicegörece",
                          "country":  "TR",
                          "time":  "08:00",
-                         "discharge_m3s":  9,
+                         "discharge_m3s":  7,
                          "lat":  41.084,
                          "lon":  26.535
                      }
@@ -382,6 +382,22 @@
                                          "ergene_inanli":  2,
                                          "ergene_luleburgaz":  3,
                                          "ergene_yenicegorece":  9
+                                     }
+                    },
+                    {
+                        "date":  "2026-12-31",
+                        "display_date":  "31.12.2026",
+                        "fetched_at_utc":  "2026-12-31T11:35:09Z",
+                        "stations":  {
+                                         "tunca_elhova":  12,
+                                         "tunca_suakacagi":  13,
+                                         "meric_harmanli":  62,
+                                         "meric_svilengrad":  89,
+                                         "meric_kirishane":  170,
+                                         "meric_ipsala":  181,
+                                         "ergene_inanli":  2,
+                                         "ergene_luleburgaz":  3,
+                                         "ergene_yenicegorece":  7
                                      }
                     }
                 ]
